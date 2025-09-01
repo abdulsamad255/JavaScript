@@ -1,2 +1,2 @@
-# JavaScript
-This is Core JavaScript tutorial
+# Javascript-Tutorial
+A quick javascript tutorial

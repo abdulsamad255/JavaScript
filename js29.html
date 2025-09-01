@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+</head>
+<body id="bd">
+    <button id="btn">Click me</button>
+    <button id="btnn">Click me to switch to light mode</button>
+    <p id="msg"></p>
+
+
+    <script>
+        let button = document.getElementById("btn");
+        let btn = document.getElementById("btnn")
+        let msg = document.getElementById("msg");
+        let bd = document.getElementById("bd");
+
+        button.addEventListener("click", function(){
+            msg.innerText = "Button was clicked!";
+            msg.style.color ="green";
+            button.style.background = "red";
+            bd.style.background = "black";
+            
+        });
+
+        btn.addEventListener("click", function(){
+
+           
+            bd.style.background = "white";
+        });
+    </script>
+</body>
+
+</html>

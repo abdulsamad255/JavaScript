@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change DOM</title>
+</head>
+<body>
+    <h1 id="title">Old Text</h1>
+
+    <script>
+        let heading = document.getElementById("title");
+
+        heading.innerText = "New Text"; //change text
+        heading.style.color = "blue"; // change color
+        heading.style.fontSize = "30px"; // change size
+    </script>
+</body>
+</html>

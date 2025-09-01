@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Methods</title>
+</head>
+<body>
+    <h1>Object with method</h1>
+
+    <script>
+        let car = {
+            brand : "Toyota",
+            model : "Corolla",
+            start : function(){
+                return this.brand + " " + this.model + " has started";
+            }
+        };
+        document.write(car.start());
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Example</title>
+</head>
+<body>
+    <input type="text" id="nameInput" placeholder="Enter your name"> <br>
+    <button id="submitBtn">Submit</button> <br>
+    <p id="result"></p>
+
+
+
+    <script>
+        let input = document.getElementById("nameInput");
+        let button = document.getElementById("submitBtn");
+        let result = document.getElementById("result");
+
+        button.addEventListener("click", () =>{
+            let name = input.value;
+            result.innerText = "Hello, "+name+"! ";
+        });
+    </script>
+</body>
+</html>

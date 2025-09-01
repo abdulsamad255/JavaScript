@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Elements</title>
+</head>
+<body>
+    <div id="container"></div>
+
+    <script>
+        let container = document.getElementById("container");
+
+        // create element
+        let newPara = document.createElement("p");
+        newPara.innerText = "This is a new paragraph";
+        container.appendChild(newPara); // add inside div
+        container.style.color = "blue";
+
+        // remove element
+        // container.removeChild(newPara);
+    </script>
+</body>
+</html>

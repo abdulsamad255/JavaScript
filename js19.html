@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>variable scope</title>
+</head>
+<body>
+    <h1>variable scope </h1>
+    <h2>Global var=available everywhere</h2>
+    <h2>Local var=available only inside function</h2>
+    <script>
+        let globalVar = "I am global";
+
+        function test(){
+            let localVar = "I am local";
+            document.write(globalVar + "<br>");
+            document.write(localVar + "<br>");
+        }
+
+        test();
+        document.write(globalVar + "<br>")
+        // document.write(localVar + "<br>") not accessible here
+    </script>
+</body>
+</html>

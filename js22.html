@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array methods</title>
+</head>
+<body>
+    <h1>Array methods</h1>
+
+
+    <script>
+        let number = [10,20,30];
+        number.push(40); //add at the end
+        document.write(number + "<br>");
+
+        number.pop();// removes last
+        document.write(number + "<br>");
+
+        number.unshift(5);// add at start
+        document.write(number + "<br>");
+
+        number.shift(); //remove first
+        document.write(number + "<br>");
+
+        // Loop through array
+
+        number.forEach(num =>{
+            document.write("number: "+ num + "<br>");
+        });
+    </script>
+</body>
+</html>
